@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExecutiveWeeklyReportData",
+  "type": "object",
+  "required": ["project_name", "period", "overall_status", "progress_groups", "next_week_plan", "risks"],
+  "properties": {
+    "project_name": { "type": "string", "minLength": 1 },
+    "report_title": { "type": "string" },
+    "period": { "type": "string", "description": "e.g. 2026.12.07 - 2026.12.13" },
+    "reporter": { "type": "string" },
+    "audience": { "type": "string" },
+    "overall_status": { "type": "string", "minLength": 1 },
+    "progress_groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["theme", "items"],
+        "properties": {
+          "theme": { "type": "string" },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "next_week_plan": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": { "type": "string" }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item", "owner", "impact_and_action"],
+        "properties": {
+          "item": { "type": "string" },
+          "owner": { "type": "string" },
+          "severity": { "type": "string", "enum": ["blocked", "pending", "watch", "normal"] },
+          "badge": { "type": "string" },
+          "impact_and_action": { "type": "string" }
+        }
+      }
+    }
+  }
+}
