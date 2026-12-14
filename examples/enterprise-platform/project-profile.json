@@ -1,0 +1,17 @@
+{
+  "project_name": "企业核心业务平台二期",
+  "report_title_suffix": "项目周报",
+  "audience": "公司管理层与客户项目对接人",
+  "default_theme": "formal-bw",
+  "linked_systems": ["旧版核心系统", "统一身份中心"],
+  "key_stakeholders": [
+    {
+      "name": "客户信息中心（张工）",
+      "keep_original_title": true
+    }
+  ],
+  "redaction_rules": [
+    "隐藏 Bug 编号、SQL 索引和自测造数等底层技术明细，转化为业务结果与性能指标",
+    "保留关联系统名称与客户对接人既定称呼"
+  ]
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>企业核心业务平台二期项目周报</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm 14mm;
+    }
+
+    :root {
+      --ink: #000000;
+      --accent: #000000;
+      --muted: #333333;
+      --border: #000000;
+      --thead-bg: #000000;
+      --thead-fg: #FFFFFF;
+      --row-alt: #FAFAFA;
+      --blocked: #B91C1C;
+      --pending: #B45309;
+      --watch: #374151;
+      --base-font: 10pt;
+      --line-height: 1.48;
+      --section-gap: 11px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: var(--base-font);
+      line-height: var(--line-height);
+    }
+
+    .sheet {
+      width: 100%;
+      max-width: 794px;
+      margin: 0 auto;
+      background: #FFFFFF;
+    }
+
+    @media screen {
+      body {
+        background: #F3F4F6;
+        padding: 20px 12px;
+      }
+      .sheet {
+        padding: 28px 34px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      }
+    }
+
+    .report-header {
+      margin-bottom: calc(var(--section-gap) + 2px);
+    }
+
+    .report-title {
+      margin: 0;
+      font-size: 16pt;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.3px;
+    }
+
+    .report-meta {
+      margin-top: 5px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 9pt;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: var(--section-gap);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-heading {
+      margin: 0 0 5px 0;
+      padding-left: 8px;
+      border-left: 3.5px solid var(--accent);
+      border-bottom: none;
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.3;
+    }
+
+    .summary-text {
+      margin: 0;
+      text-align: justify;
+    }
+
+    .progress-group {
+      margin-bottom: 7px;
+    }
+
+    .progress-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .group-title {
+      margin: 0 0 2px 0;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    ul.bullet-list, ol.plan-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    ul.bullet-list li, ol.plan-list li {
+      margin-bottom: 3px;
+    }
+
+    ul.bullet-list li:last-child, ol.plan-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    table.risk-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      margin-top: 4px;
+      font-size: 9.2pt;
+    }
+
+    table.risk-table thead tr {
+      background-color: var(--thead-bg) !important;
+    }
+
+    table.risk-table thead th {
+      background-color: var(--thead-bg) !important;
+      color: #FFFFFF !important;
+      font-weight: 700;
+      text-align: left;
+      padding: 5px 7px;
+      border: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    table.risk-table tbody td {
+      padding: 5px 7px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    table.risk-table tbody tr:nth-child(even) td {
+      background-color: var(--row-alt);
+    }
+
+    .col-item { width: 24%; font-weight: 600; }
+    .col-owner { width: 18%; }
+    .col-impact { width: 58%; }
+
+    .badge-blocked {
+      color: var(--blocked);
+      font-weight: 700;
+    }
+
+    .badge-pending {
+      color: var(--pending);
+      font-weight: 700;
+    }
+
+    .badge-watch {
+      color: var(--watch);
+      font-weight: 700;
+    }
+
+    .no-risk {
+      margin: 2px 0 0 0;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="report-header">
+      <h1 class="report-title">企业核心业务平台二期项目周报</h1>
+      <div class="report-meta"><span>汇报周期：2026.12.07 - 2026.12.13</span><span>汇报方：项目交付组</span><span>汇报对象：公司管理层与客户项目对接人</span></div>
+    </header>
+
+    <section>
+      <h2 class="section-heading">一、总体状态</h2>
+      <p class="summary-text">本周完成核心审批模块正式环境上线及旧版系统样本同步联调，整体交付符合里程碑节奏；统一身份中心回调白名单已连续两周待开通，需重点协调以保障下周 UAT 启动。</p>
+    </section>
+
+    <section>
+      <h2 class="section-heading">二、本周进展</h2>
+      <div class="progress-group"><p class="group-title">正式环境部署与核心功能交付</p><ul class="bullet-list"><li>审批工作流及退回重提功能完成正式环境发布与线上回归验证，核心路径运行稳定（完成度 100%）。</li><li>台账列表查询性能与筛选交互完成优化，高数据量页面响应缩短至 1 秒内。</li></ul></div><div class="progress-group"><p class="group-title">跨系统联动与验收准备</p><ul class="bullet-list"><li>与旧版核心系统完成历史单据同步联调，首批 5,000 条业务样本核对全部一致。</li><li>结合评审反馈修订完善验收测试方案（承接上周初稿），当前已形成可签字评审稿。</li></ul></div>
+    </section>
+
+    <section>
+      <h2 class="section-heading">三、下周计划</h2>
+      <ol class="plan-list"><li>协同客户信息中心完成统一身份中心生产回调白名单开通并闭环单点登录联调。</li><li>组织业务运营组拍板 3 个历史扩展字段映射口径，冻结全量迁移脚本。</li><li>启动业务部门 UAT 验收演练，收集并闭环首批业务反馈。</li><li>完成验收报告模板与上线切换预案定稿，确认正式切换窗口。</li></ol>
+    </section>
+
+    <section>
+      <h2 class="section-heading">四、风险与需协调事项</h2>
+      <table class="risk-table"><thead><tr><th class="col-item">事项</th><th class="col-owner">需配合方</th><th class="col-impact">影响及措施</th></tr></thead><tbody><tr><td class="col-item">统一身份中心生产回调白名单未开通</td><td class="col-owner">客户信息中心（张工）</td><td class="col-impact"><span class="badge-blocked">【持续阻塞】</span>已跨周两周未闭环，当前阻塞单点登录模块生产联调，直接影响下周 UAT 启动节点；建议周三前明确审批与开通时点。</td></tr><tr><td class="col-item">旧版系统 3 个扩展字段映射口径未定</td><td class="col-owner">业务运营组</td><td class="col-impact"><span class="badge-pending">【持续待定】</span>影响历史数据全量迁移脚本定稿及核对规则落地；建议周二需求对齐会上一次性确认。</td></tr></tbody></table>
+    </section>
+  </main>
+</body>
+</html>
